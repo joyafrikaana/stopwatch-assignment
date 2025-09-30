@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="theme-toggle-container">
+      <button id="theme-toggle" type="button" aria-label="Toggle dark/light theme">
+        <span class="theme-icon">◑</span>
+      </button>
+    </div>
+    <main>
+    <header>
+      <h1>Stopwatch</h1>
+    </header>
+
+    <section aria-label="Stopwatch Display">
+      <p id="time" aria-live="polite">00:00:00</p>
+    </section>
+
+    <section aria-label="Stopwatch Controls">
+      <button id="start" type="button">Start</button>
+      <button id="stop" type="button">Stop</button>
+      <button id="reset" type="button">Reset</button>
+    </section>
+  </main>
+    <script src="script.js"></script>
+</body>
+</html>
