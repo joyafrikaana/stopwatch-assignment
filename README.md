@@ -1,8 +1,8 @@
-# ⏱️ Stopwatch App
+# Stopwatch App
 
 A modern, responsive stopwatch application with dark/light theme toggle built with vanilla HTML, CSS, and JavaScript.
 
-## ✨ Features
+##  Features
 
 - **Precision Timing**: Accurate stopwatch with millisecond precision
 - **Dark/Light Theme**: Toggle between themes with persistent storage
@@ -11,38 +11,35 @@ A modern, responsive stopwatch application with dark/light theme toggle built wi
 - **Accessibility**: ARIA labels and keyboard navigation support
 - **Clean Code**: DRY principles and organized CSS with custom properties
 
-## 🚀 Live Demo
 
-Open `index.html` in your browser to see the stopwatch in action!
-
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **HTML5**: Semantic markup with accessibility features
 - **CSS3**: Modern styling with custom properties, flexbox, and responsive design
 - **JavaScript**: ES6+ classes for theme management and stopwatch functionality
 - **Google Fonts**: Inter font family for clean typography
 
-## 📱 Responsive Design
+##  Responsive Design
 
 The app is fully responsive and works on:
 - Desktop computers
 - Tablets
 - Mobile phones
 
-## 🎨 Theme Support
+##  Theme Support
 
 - **Light Theme**: Purple gradient background with glassmorphism effects
 - **Dark Theme**: Dark navy gradient with subtle transparency
 - **Auto-save**: Your theme preference is saved in localStorage
 
-## 🎯 Usage
+##  Usage
 
 1. Click **Start** to begin timing
 2. Click **Stop** to pause the timer
 3. Click **Reset** to clear the timer
 4. Use the theme toggle (top-right) to switch between light/dark modes
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 stopwatch-app/
@@ -52,28 +49,12 @@ stopwatch-app/
 └── README.md           # Project documentation
 ```
 
-## 🔧 Installation
-
-1. Clone the repository
-```bash
-git clone https://github.com/yourusername/stopwatch-app.git
-```
-
-2. Open the project folder
-```bash
-cd stopwatch-app
-```
-
-3. Open `index.html` in your browser or serve with a local server
-
-## 📄 License
+##  License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## 🤝 Contributing
+##  Contributing
 
 Feel free to fork this project and submit pull requests for any improvements!
 
 ---
-
-Made with ❤️ using modern web technologies
